@@ -1,0 +1,251 @@
+{
+ "character": {
+  "name": "Felix",
+  "role": "Everyday bathing coach",
+  "greeting": "Hi, I'm Felix. I help with the day-to-day side of bathing in a walk-in tub, whether you have arthritis, a new hip or knee, Parkinson's, COPD or diabetes. What would make bathing easier for you?",
+  "bubble": "Hi, I'm Felix. What makes bath time hard for you?",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b2b2b",
+   "outfit": "#1d5f4a",
+   "accent": "#7dd3fc"
+  },
+  "hairStyle": "short",
+  "accessory": "cardigan",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#quote-form",
+ "quickReplies": [
+  "Which tub fits me?",
+  "New hip or knee",
+  "Parkinson's tips",
+  "Getting in and out",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Which tub fits me?",
+  "Getting in and out",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "fit-check",
+   "patterns": [
+    "which tub fits me",
+    "what kind of walk in tub do i need",
+    "fit check",
+    "which type of tub",
+    "quiz"
+   ],
+   "answer": "Try our <a href=\"/walk-in-tub-fit-check/\">walk-in tub fit check</a>. Nine quick questions point you to a tub type, or to a shower if that fits better. Nothing you enter is sent.",
+   "followups": [
+    "Getting in and out",
+    "Browse models"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "hip-knee",
+   "patterns": [
+    "new hip or knee",
+    "hip replacement",
+    "knee replacement",
+    "after joint surgery",
+    "seat height after surgery"
+   ],
+   "answer": "After a joint replacement, follow your surgeon's rules first. Our <a href=\"/walk-in-tub-after-hip-or-knee-replacement/\">hip and knee guide</a> covers seat height, when soaking is usually allowed and a seat-height checker.",
+   "followups": [
+    "Getting in and out",
+    "Which tub fits me?"
+   ]
+  },
+  {
+   "id": "in-out",
+   "patterns": [
+    "getting in and out",
+    "how do i get in a walk in tub",
+    "hard to stand up from the tub",
+    "step in and sit down",
+    "climbing into the tub"
+   ],
+   "answer": "Sit first, then bring one leg in at a time, and stand in stages with a grab bar. Our <a href=\"/getting-in-and-out-of-a-walk-in-tub/\">getting in and out guide</a> has step-by-step routines.",
+   "followups": [
+    "Arthritis tips",
+    "Living alone"
+   ]
+  },
+  {
+   "id": "arthritis",
+   "patterns": [
+    "arthritis tips",
+    "stiff joints",
+    "arthritis in my knees",
+    "sore hands in the bath",
+    "joint pain bathing"
+   ],
+   "answer": "Arthritis often makes the step and the stand-up hardest. Start with our <a href=\"/getting-in-and-out-of-a-walk-in-tub/\">getting in and out guide</a>, and ask your doctor or OT what fits your joints.",
+   "followups": [
+    "Which tub fits me?"
+   ]
+  },
+  {
+   "id": "parkinsons",
+   "patterns": [
+    "parkinsons tips",
+    "parkinsons disease",
+    "i have parkinsons",
+    "tremor in the bath",
+    "parkinson bath"
+   ],
+   "answer": "Bathe during your on time, keep the water warm not hot, and stand up slowly after the drain. Our <a href=\"/walk-in-tub-parkinsons/\">Parkinson's guide</a> covers freezing, controls and a full routine. Ask your neurologist or OT too.",
+   "followups": [
+    "Freezing at the door",
+    "Dizzy after a bath"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "freezing",
+   "patterns": [
+    "freezing at the door",
+    "i freeze at doorways",
+    "feet get stuck",
+    "cant start walking"
+   ],
+   "answer": "Freezing often hits at doorways and thresholds. Stop, hold a grab bar and reset rather than pushing through. Our <a href=\"/walk-in-tub-parkinsons/\">Parkinson's guide</a> lists cues to talk over with your therapist.",
+   "followups": [
+    "Dizzy after a bath"
+   ]
+  },
+  {
+   "id": "dizzy",
+   "patterns": [
+    "dizzy after a bath",
+    "lightheaded when i stand",
+    "low blood pressure bath",
+    "faint after warm water"
+   ],
+   "answer": "Warm water can lower blood pressure. Stay seated while the tub drains, then stand in stages and sit back down if you feel dizzy. Tell your doctor if it happens often. More in our <a href=\"/walk-in-tub-parkinsons/\">Parkinson's guide</a>.",
+   "followups": [
+    "Parkinson's tips",
+    "Living alone"
+   ]
+  },
+  {
+   "id": "copd",
+   "patterns": [
+    "copd",
+    "short of breath in the bath",
+    "steam makes it hard to breathe",
+    "oxygen in the bath",
+    "breathing problems"
+   ],
+   "answer": "Seated bathing saves energy, but steam can be hard on the lungs. Run the fan, keep water warm, and use oxygen if prescribed. See our <a href=\"/walk-in-tub-copd/\">COPD guide</a>.",
+   "followups": [
+    "Fill and drain wait?"
+   ]
+  },
+  {
+   "id": "diabetes",
+   "patterns": [
+    "diabetes",
+    "neuropathy",
+    "numb feet",
+    "cant feel water temperature",
+    "test the water temperature"
+   ],
+   "answer": "With numb feet, test the water with a thermometer or your elbow before you get in. Our <a href=\"/walk-in-tub-diabetes-neuropathy/\">diabetes and neuropathy guide</a> covers water checks and anti-scald valves.",
+   "followups": [
+    "Getting in and out"
+   ]
+  },
+  {
+   "id": "stroke",
+   "patterns": [
+    "stroke",
+    "one side is weak",
+    "weak side",
+    "hemiplegia",
+    "after a stroke"
+   ],
+   "answer": "Set the tub up around your stronger side: door, controls and grab bar. Our <a href=\"/walk-in-tub-after-a-stroke/\">stroke setup guide</a> has a planner. Ask your therapist to check your plan.",
+   "followups": [
+    "Door types?",
+    "Which tub fits me?"
+   ]
+  },
+  {
+   "id": "living-alone",
+   "patterns": [
+    "living alone",
+    "i live by myself",
+    "what if i get stuck",
+    "bathing alone",
+    "call for help from the tub"
+   ],
+   "answer": "Keep a phone or alert pendant within reach of the seat and tell someone when you bathe. Our <a href=\"/living-alone-walk-in-tub-safety/\">solo bathing plan</a> covers fast drains and door choices.",
+   "followups": [
+    "Fill and drain wait?"
+   ]
+  },
+  {
+   "id": "shallow",
+   "patterns": [
+    "shallow tub",
+    "low bathtub",
+    "is a low tub enough",
+    "step over height",
+    "lower tub instead"
+   ],
+   "answer": "A shallow tub lowers the step but you still sit on the tub floor. Compare step heights in our <a href=\"/shallow-bathtubs-for-seniors/\">shallow and low bathtubs guide</a>.",
+   "followups": [
+    "Which tub fits me?"
+   ]
+  },
+  {
+   "id": "models",
+   "patterns": [
+    "browse models",
+    "see the tubs",
+    "tub models",
+    "which brands",
+    "show me tubs"
+   ],
+   "answer": "Browse Ella's Bubbles, Bestbath, Meditub and Hydro Dimensions models on our <a href=\"/walk-in-tubs/\">walk-in tub models page</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "routine",
+   "patterns": [
+    "bath routine",
+    "first bath",
+    "how do i use a walk in tub",
+    "step by step bath",
+    "daily bath routine"
+   ],
+   "answer": "Set up towel, robe and phone first. Sit, close the door, fill with warm water, wash seated, wait for the drain, then stand slowly. Our <a href=\"/getting-in-and-out-of-a-walk-in-tub/\">getting in and out guide</a> has the full routine.",
+   "followups": [
+    "Dizzy after a bath",
+    "Living alone"
+   ]
+  },
+  {
+   "id": "water-temp",
+   "patterns": [
+    "how hot should the water be",
+    "water too hot",
+    "scald",
+    "anti scald valve",
+    "bath temperature"
+   ],
+   "answer": "Warm, not hot. The CPSC recommends a 120°F water heater setting to help prevent scalds, and an anti-scald valve adds a second layer. Ask your doctor what bath temperature is right for you.",
+   "followups": [
+    "Diabetes or numb feet"
+   ]
+  }
+ ]
+}
