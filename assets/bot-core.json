@@ -3,11 +3,8 @@
  "updated": "2026-11-30",
  "intents": [
   {
-   "id": "cyber-week-offer",
+   "id": "current-offers",
    "patterns": [
-    "cyber monday",
-    "cyber week",
-    "black friday",
     "promo",
     "promo code",
     "promotion",
@@ -20,7 +17,7 @@
     "senior discount",
     "veteran discount"
    ],
-   "answer": "Yes. For Cyber Week, November 30 through Sunday, December 6, 2026, full installations get an extra $500 off, on top of $2,000 off an installed walk-in tub or roll-in shower with code SENIOR. Veterans save $250 more. After that date, please call {phone} for current offers.",
+   "answer": "Offers change, so please call {phone} to hear what is current for your area. Veterans may qualify for the VA HISA grant; ask us how it works.",
    "followups": [
     "How do quotes work?",
     "Do you install near me?"

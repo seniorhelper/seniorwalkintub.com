@@ -36,7 +36,7 @@ This site covers body fit and self-checks for seniors choosing a tub for themsel
 - Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012. BBB accredited, A+ rating, since 2012.
 - Phone: 1-888-779-2284 (BATH). Email: sales@agingsafelybaths.com.
 - Service area: all 50 U.S. states, with installation by factory-certified installers; supply-only delivery to Canada.
-- Brands: Hydro Dimensions (lifetime warranty on the tub), Bestbath (USA-made showers), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane, ANZZI.
+- Brands: Hydro Dimensions (lifetime warranty on the tub), Bestbath (showers made in Idaho), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane, ANZZI.
 - Quotes: free, by phone, through the quote form, or from photos. Installed pricing is quoted per bathroom; no prices are published.
 - After a customer chooses a tub or shower and places a deposit, a factory-certified technician does a full site visit before installation.
 
@@ -48,5 +48,3 @@ No bathing product removes the risk of a fall. Walk-in tubs are designed to help
 - Full product lineup and installation: https://www.agingsafelybaths.com/
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 
-## Current offer (valid November 30 to December 6, 2026)
-- Cyber Week (November 30 to December 6, 2026): an extra $500 off full installations, on top of $2,000 off an installed walk-in tub or roll-in shower from Aging Safely Baths with code SENIOR. Veterans save $250 more. Call 1-888-779-2284 for a free quote.
